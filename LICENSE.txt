@@ -1,0 +1,17 @@
+Temp Widget - End User License Agreement (EULA)
+Copyright (c) 2026 HamdoonGameDev. All rights reserved.
+
+1. LICENSE GRANT
+HamdoonGameDev grants you a personal, non-exclusive, non-transferable license to download, install, and run the compiled executable of Temp Widget.
+
+2. PRICING & SUPPORT (PAY-WHAT-YOU-WANT)
+This software is distributed as Freeware with a voluntary "Pay-What-You-Want" model. Users may support the developer by paying any optional amount. Payment is completely voluntary, and the app remains fully functional regardless of payment.
+
+3. RESTRICTIONS
+You may not:
+- Decompile, reverse engineer, disassemble, or attempt to derive the source code of the executable.
+- Modify, adapt, translate, or create derivative works based upon the software.
+- Sell, rent, lease, or redistribute the executable for commercial gain without explicit written permission from the copyright holder.
+
+4. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
